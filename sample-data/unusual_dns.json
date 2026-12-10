@@ -1,0 +1,29 @@
+{
+  "source_type": "FIREWALL_ALERT",
+  "source_identifier": "FW-DNS-ALERT-5521",
+  "event_type": "UNUSUAL_DNS_ACTIVITY",
+  "source_severity": "HIGH",
+  "timestamp": "2026-11-13T23:18:40Z",
+  "source_ip": "10.0.12.88",
+  "destination_ip": "8.8.8.8",
+  "hostname": "SRV-APP-04.corp.internal",
+  "username": "svc_appsync",
+  "device_info": {
+    "os": "Ubuntu 22.04 LTS",
+    "subnet": "10.0.12.0/24",
+    "gateway": "10.0.12.1"
+  },
+  "user_info": {
+    "account_name": "svc_appsync",
+    "is_service_account": true
+  },
+  "raw_details": {
+    "query": "4a7f8b9c0d1e2f.stage2.c2infra-badactor.xyz",
+    "query_type": "TXT",
+    "response_code": "NOERROR",
+    "bytes_out": 42980,
+    "tunneling_score": 0.89,
+    "threat_category": "DNS Exfiltration / Tunneling"
+  }
+}
+

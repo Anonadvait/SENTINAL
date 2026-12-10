@@ -1,0 +1,31 @@
+{
+  "source_type": "SIEM_ALERT",
+  "source_identifier": "SIEM-EVT-2026-90412",
+  "event_type": "AUTHENTICATION_FAILURE",
+  "source_severity": "MEDIUM",
+  "timestamp": "2026-11-13T22:14:05Z",
+  "source_ip": "192.168.1.105",
+  "destination_ip": "10.0.0.5",
+  "hostname": "DC01.corp.internal",
+  "username": "jdoe",
+  "device_info": {
+    "os": "Windows Server 2022",
+    "domain": "corp.internal",
+    "role": "Domain Controller"
+  },
+  "user_info": {
+    "account_name": "jdoe",
+    "department": "Engineering",
+    "email": "jdoe@corp.internal"
+  },
+  "raw_details": {
+    "event_id": 4625,
+    "log_name": "Security",
+    "sub_status": "0xC000006A",
+    "failure_reason": "Unknown user name or bad password",
+    "logon_type": 3,
+    "workstation_name": "WS-DEV-105",
+    "caller_process_name": "-"
+  }
+}
+

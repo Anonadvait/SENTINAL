@@ -1,0 +1,29 @@
+{
+  "source_type": "SIEM_ALERT",
+  "source_identifier": "SIEM-CORR-2026-1049",
+  "event_type": "MULTIPLE_FAILED_LOGINS",
+  "source_severity": "CRITICAL",
+  "timestamp": "2026-11-13T23:30:15Z",
+  "source_ip": "203.0.113.195",
+  "destination_ip": "10.0.1.20",
+  "hostname": "VPN-GW-01.corp.internal",
+  "username": "admin",
+  "device_info": {
+    "device_role": "VPN Gateway",
+    "vendor": "Palo Alto Networks",
+    "location": "Edge-DMZ"
+  },
+  "user_info": {
+    "account_name": "admin",
+    "account_status": "LOCKED",
+    "target_system": "GlobalProtect VPN"
+  },
+  "raw_details": {
+    "failed_attempts_count": 14,
+    "time_window_seconds": 60,
+    "user_agents": ["python-requests/2.31.0"],
+    "geo_country": "RU",
+    "threat_signature": "Brute Force Authentication Attempt - Gateway Threshold Exceeded"
+  }
+}
+

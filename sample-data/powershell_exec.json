@@ -1,0 +1,31 @@
+{
+  "source_type": "EDR_ALERT",
+  "source_identifier": "EDR-DET-88310",
+  "event_type": "SUSPICIOUS_PROCESS_EXECUTION",
+  "source_severity": "HIGH",
+  "timestamp": "2026-11-13T23:02:18Z",
+  "source_ip": "10.0.4.45",
+  "destination_ip": null,
+  "hostname": "FIN-LPT-009.corp.internal",
+  "username": "sconnor",
+  "device_info": {
+    "os": "Windows 11 Pro 23H2",
+    "agent_version": "7.14.2",
+    "mac_address": "00:1A:2B:3C:4D:5E"
+  },
+  "user_info": {
+    "account_name": "sconnor",
+    "department": "Finance",
+    "privilege_level": "standard"
+  },
+  "raw_details": {
+    "process_name": "powershell.exe",
+    "process_path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "parent_process": "excel.exe",
+    "command_line": "powershell.exe -nop -w hidden -enc JABjAGwAaQBlAG4AdAAgAD0AIABOAGUAdwAtAE8AYgBqAGUAYwB0...",
+    "mitre_technique_id": "T1059.001",
+    "mitre_tactic": "Execution",
+    "hash_sha256": "8f3b1456a0cb39d481f14c2b9a78129846387062137682498721389021873192"
+  }
+}
+

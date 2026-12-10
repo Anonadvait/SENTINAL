@@ -1,0 +1,29 @@
+{
+  "source_type": "FIREWALL_ALERT",
+  "source_identifier": "FW-OUT-ALERT-99812",
+  "event_type": "SUSPICIOUS_NETWORK_CONNECTION",
+  "source_severity": "HIGH",
+  "timestamp": "2026-11-13T23:45:00Z",
+  "source_ip": "10.0.4.45",
+  "destination_ip": "198.51.100.77",
+  "hostname": "FIN-LPT-009.corp.internal",
+  "username": "sconnor",
+  "device_info": {
+    "zone": "Internal-LAN",
+    "interface": "eth0",
+    "mac_address": "00:1A:2B:3C:4D:5E"
+  },
+  "user_info": {
+    "account_name": "sconnor"
+  },
+  "raw_details": {
+    "dest_port": 4444,
+    "source_port": 49210,
+    "protocol": "TCP",
+    "action": "PERMIT",
+    "reputation": "MALICIOUS_C2",
+    "threat_intel_feed": "AlienVault OTX",
+    "payload_preview_hex": "4d5a90000300000004000000ffff0000"
+  }
+}
+

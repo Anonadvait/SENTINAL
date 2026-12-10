@@ -1,0 +1,5 @@
+.brand { display: inline-flex; align-items: center; gap: .48em; font: 700 1.45rem/1 "Bricolage Grotesque", sans-serif; letter-spacing: -.055em; }
+.mark { display: inline-flex; align-items: center; gap: 2px; height: .96em; transform: skewY(-20deg); }
+.mark i { display: block; width: .19em; height: 64%; background: currentColor; }
+.mark i:first-child { align-self: flex-end; }
+.mark i:last-child { align-self: flex-start; }

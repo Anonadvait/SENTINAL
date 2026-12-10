@@ -1,0 +1,6 @@
+source_type,source_identifier,event_type,source_severity,timestamp,source_ip,destination_ip,hostname,username,raw_details
+SIEM_ALERT,CSV-SIEM-001,AUTHENTICATION_FAILURE,MEDIUM,2026-11-13T20:10:00Z,192.168.1.50,10.0.0.5,DC01.corp.internal,asmith,"{""attempt"": 1, ""service"": ""Kerberos""}"
+EDR_ALERT,CSV-EDR-002,SUSPICIOUS_PROCESS_EXECUTION,HIGH,2026-11-13T20:15:30Z,10.0.3.12,,HR-PC-01.corp.internal,mross,"{""process"": ""cmd.exe"", ""cmdline"": ""whoami /all""}"
+FIREWALL_ALERT,CSV-FW-003,SUSPICIOUS_NETWORK_CONNECTION,CRITICAL,2026-11-13T20:20:00Z,10.0.3.12,203.0.113.88,HR-PC-01.corp.internal,mross,"{""port"": 8080, ""proto"": ""TCP""}"
+MANUAL_UPLOAD,CSV-MAN-004,UNUSUAL_DNS_ACTIVITY,MEDIUM,2026-11-13T20:25:12Z,10.0.1.100,1.1.1.1,DNS-GW.corp.internal,system,"{""query"": ""tunnel.suspicious-domain.com""}"
+
